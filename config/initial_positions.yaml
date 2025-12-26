@@ -1,6 +1,6 @@
-shoulder_pan_joint: 0.0
-shoulder_lift_joint: -1.57
-elbow_joint: 0.0
-wrist_1_joint: -1.57
-wrist_2_joint: 0.0
-wrist_3_joint: 0.0
+elbow_joint: 2.4472
+shoulder_lift_joint: -2.3258
+shoulder_pan_joint: 1.5621
+wrist_1_joint: -1.215
+wrist_2_joint: -1.6315
+wrist_3_joint: -3.0895

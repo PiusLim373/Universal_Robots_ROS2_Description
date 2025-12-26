@@ -1,0 +1,43 @@
+<sdf version="1.7">
+  <model name="part">
+    <static>false</static>
+
+    <link name="link">
+      <inertial>
+        <mass>4.0</mass>
+        <inertia>
+          <ixx>2.001</ixx>
+          <iyy>2.001</iyy>
+          <izz>2.001</izz>
+        </inertia>
+      </inertial>
+
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://ur_description//meshes/prime2_obj/foup.stl</uri>
+            <scale>0.001 0.001 0.001</scale>
+          </mesh>
+        </geometry>
+        <material>
+            <pbr>
+            <metal>
+                <base_color>0.6 0.6 0.6 1.0</base_color>  <!-- gray -->
+                <roughness>0.7</roughness>
+                <metalness>0.1</metalness>
+            </metal>
+            </pbr>
+        </material>
+      </visual>
+
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://ur_description/meshes/prime2_obj/foup.stl</uri>
+            <scale>0.001 0.001 0.001</scale>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>
